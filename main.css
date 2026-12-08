@@ -7854,6 +7854,12 @@
 				width: 100%;
 			}
 
+			
+.dark-mode {
+  background-color: black;
+  color: white;
+}
+
 				.items.style2.small > *:nth-child(-n + 1) {
 					border-top-width: 0;
 				}
